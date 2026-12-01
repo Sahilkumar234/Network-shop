@@ -160,7 +160,4 @@ Command: `sudo ./demo.sh`
 
 ---
 
-### How to fill this file
-1. `mkdir -p ~/netshop/docs/screenshots`
-2. Take each screenshot and save it into that folder with the exact file name shown in the `![...](...)` line above.
-3. Open this file in VS Code and press `Ctrl+Shift+V`: every image that shows is in the right place; a broken image means the file name or path is wrong.
+
